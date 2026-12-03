@@ -1,0 +1,73 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f3f6;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.app h1 {
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.product-card {
+  max-width: 450px;
+  margin: auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.product-card h2 {
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: bold;
+  color: #16803c;
+  margin-bottom: 15px;
+}
+
+.discount {
+  color: #e05252;
+  margin-bottom: 20px;
+}
+
+.tags h3 {
+  margin-bottom: 12px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 8px 12px;
+  margin: 5px;
+  background-color: #e5e7eb;
+  color: #333;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.first-tag {
+  background-color: #2563eb;
+  color: white;
+}
+
+.message {
+  text-align: center;
+  margin-top: 100px;
+}
